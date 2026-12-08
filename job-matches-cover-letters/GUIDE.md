@@ -94,7 +94,7 @@ Change the first five; the rest have defaults.
 - `yourName`: closes every letter.
 - `language`: the language of the reasons, dealbreakers and advice. Any language name: English (default), German, French, Spanish, Italian, Dutch, Portuguese, Polish, Japanese. It does not have to match the job ad or your CV.
 - `letterLanguage` (default `same as the job ad`): letters and summaries in the ad's language. Or a fixed language, for example `English`.
-- `minScore` (default 70): jobs scoring at least this get a letter. Example: 80 = fewer, stronger matches; 60 = also jobs with one requirement you don't meet (for example a language level). Below 60 most letters go to jobs that don't fit.
+- `minScore` (default 60): jobs scoring at least this get a letter. 60 includes good jobs with one requirement you don't fully meet (for example a language level or a year less experience); 70 or 80 = fewer, stronger matches. Below 60 most letters go to jobs that don't fit.
 - `letterStyle` (default empty, optional): extra instructions for the letter. Examples: `formal, Sie-Form, Swiss spelling with ss` or `British English, warm tone`.
 - `letterWords` (default 180-250): target length of a letter, for example `120-180` for a short one.
 - `postedWithinDays` (1): only jobs posted in the last 24 hours, for a daily run. Fractions work: 0.6 for twice a day, 0.3 for every 6 hours (see the full guide, Setup step 9).
